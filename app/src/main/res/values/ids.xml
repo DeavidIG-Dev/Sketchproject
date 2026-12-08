@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<item name="main" type="id" />
+	<item name="bar_search" type="id" />
+	<item name="profile" type="id" />
+	<item name="changelog" type="id" />
+	<item name="settings" type="id" />
+	<item name="application_information" type="id" />
+	<item name="discord" type="id" />
+	<item name="github" type="id" />
+	<item name="menu_options" type="id" />
+	<item name="docked_project_list" type="id" />
+	<item name="project_list" type="id" />
+	<item name="button_project_creator" type="id" />
+	<item name="menu_restore" type="id" />
+	<item name="menu_create" type="id" />
+</resources>

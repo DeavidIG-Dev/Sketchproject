@@ -1,0 +1,20 @@
+<resources>
+	<string name="app_name">Sketchproject</string>
+	<item name="search_project" type="string"  />
+	<item name="enter_project_name" type="string" />
+	<item name="logout" type="string" />
+	<item name="options" type="string" />
+	<item name="changelog" type="string" />
+	<item name="settings" type="string" />
+	<item name="application_information" type="string" />
+	<item name="related_links" type="string" />
+	<!-- <item name="discord" type="string" /> -->
+	<!-- <item name="github" type="string" /> -->
+	<!-- <item name="legal" type="string" /> -->
+	<item name="licence" type="string" />
+	<item name="credits" type="string" />
+	<item name="back_again_to_exit" type="string" />
+	<item name="projects" type="string" />
+	<item name="restore" type="string" />
+	<item name="create" type="string" />
+</resources>
